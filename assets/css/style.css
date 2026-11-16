@@ -135,6 +135,7 @@ html[lang^="zh"] .h2 { font-family: var(--serif-cjk); font-weight: 700; letter-s
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
 .brand-mark { width: 32px; height: 32px; }
 .brand-name { font: 600 21px/1 var(--serif); letter-spacing: -.01em; }
+.brand-zh { font: 500 14px/1 var(--serif-cjk); color: var(--ink-3); letter-spacing: .12em; padding-left: 10px; border-left: 1px solid var(--line-strong); }
 .nav { display: flex; gap: 6px; margin-left: auto; }
 .nav a { padding: 8px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 500; color: var(--ink-2); transition: background .2s, color .2s; }
 .nav a:hover { color: var(--ink); background: var(--paper-2); }
@@ -178,10 +179,11 @@ html:not([lang^="zh"]) [data-lang-opt="en"], html[lang^="zh"] [data-lang-opt="zh
 .t5 { right: 18%; bottom: 0%; width: 25%; rotate: 7deg; animation-delay: -3s; }
 .owl { position: absolute; width: 30%; left: 38%; top: 38%; filter: drop-shadow(0 18px 24px rgba(40,30,10,.25)); animation: float 7s ease-in-out infinite; animation-delay: -2.5s; }
 .seal-stamp {
-  position: absolute; left: -2%; top: 52%; width: 60px; height: 60px; border-radius: 8px;
-  display: grid; place-items: center; text-align: center;
-  font: 700 15px/1.05 var(--serif-cjk); color: #fff; background: var(--seal);
-  rotate: -10deg; box-shadow: var(--shadow-md); letter-spacing: .08em;
+  position: absolute; left: -1%; top: 42%; padding: 12px 9px; border-radius: 8px;
+  writing-mode: vertical-rl; text-orientation: upright;
+  font: 700 17px/1 var(--serif-cjk); color: #fff; background: var(--seal);
+  rotate: -8deg; box-shadow: var(--shadow-md); letter-spacing: .14em;
+  outline: 1.5px solid rgba(255, 255, 255, .55); outline-offset: -5px;
 }
 @keyframes float { 50% { transform: translateY(-10px); } }
 
@@ -391,6 +393,6 @@ html[lang^="zh"] .pillar h3 { font-family: var(--serif-cjk); }
   .chip { font-size: 12px; padding: 6px 11px 6px 9px; }
   .pillars { grid-template-columns: 1fr; }
   .footer-base { flex-direction: column; }
-  .seal-stamp { width: 48px; height: 48px; font-size: 12px; }
+  .seal-stamp { font-size: 13px; padding: 9px 7px; }
   .hero-cta .btn-primary { width: 100%; }
 }

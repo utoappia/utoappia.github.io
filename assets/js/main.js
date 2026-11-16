@@ -7,11 +7,11 @@
   var META = {
     en: {
       title: "Utoappia — Apps rooted in timeless traditions",
-      desc: "Utoappia is an independent studio building calm, carefully crafted iOS and Android apps: Board Game Coach, 心誠則靈, Chrono-Acupuncture (子午靈龜) and 五運六氣."
+      desc: "Utoappia (烏托應用邦) is an independent studio building calm, carefully crafted iOS and Android apps: Board Game Coach, 心誠則靈, Chrono-Acupuncture (子午靈龜) and 五運六氣."
     },
     zh: {
-      title: "Utoappia — 以科技傳承經典智慧",
-      desc: "Utoappia 是一間獨立應用工作室，作品包括 Board Game Coach 棋類教練、心誠則靈、子午靈龜與五運六氣，支援 iOS 與 Android。"
+      title: "烏托應用邦 Utoappia — 以科技傳承經典智慧",
+      desc: "烏托應用邦（Utoappia）是一間獨立應用工作室，作品包括 Board Game Coach 棋類教練、心誠則靈、子午靈龜與五運六氣，支援 iOS 與 Android。"
     }
   };
   var nodes = Array.prototype.slice.call(document.querySelectorAll("[data-zh]"));
