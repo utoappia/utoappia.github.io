@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Utoappia — Apps rooted in timeless traditions</title>
+  <meta name="description" content="Utoappia is an independent studio building calm, carefully crafted iOS and Android apps: Board Game Coach, 心誠則靈, Chrono-Acupuncture (子午靈龜) and 五運六氣.">
+  <meta name="theme-color" content="#f6f2ea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://utoappia.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Utoappia">
+  <meta property="og:title" content="Utoappia — Apps rooted in timeless traditions">
+  <meta property="og:description" content="Classic board games with a patient AI coach, a pocket temple, and tools for the classical theory of Traditional Chinese Medicine. On iOS and Android.">
+  <meta property="og:url" content="https://utoappia.github.io/">
+  <meta property="og:image" content="https://utoappia.github.io/assets/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Utoappia",
+    "url": "https://utoappia.github.io/",
+    "logo": "https://utoappia.github.io/assets/img/apple-touch-icon.png",
+    "email": "utoappia@gmail.com",
+    "sameAs": [
+      "https://apps.apple.com/developer/id1111361894",
+      "https://play.google.com/store/apps/developer?id=Utoappia"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#apps" data-zh="跳至應用">Skip to apps</a>
+
+  <!-- ───────────── Header ───────────── -->
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Utoappia home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="var(--seal)"/><path d="M12 10v11.5a8 8 0 0 0 16 0V10" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><circle cx="20" cy="21.5" r="2.4" fill="#fff"/></svg>
+        <span class="brand-name">Utoappia</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#apps" data-zh="作品">Apps</a>
+        <a href="#approach" data-zh="理念">Approach</a>
+        <a href="#contact" data-zh="聯絡">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="lang-toggle" type="button" aria-label="Switch language / 切換語言">
+          <span data-lang-opt="en">EN</span><span class="sep">/</span><span data-lang-opt="zh">中文</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ───────────── Hero ───────────── -->
+    <section class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal" data-zh="獨立應用工作室 · iOS 與 Android">Independent app studio · iOS &amp; Android</p>
+          <h1 class="display reveal" data-zh="把<em>千年智慧</em>，<br>裝進你的口袋。">Timeless traditions,<br><em>thoughtfully</em> made modern.</h1>
+          <p class="lede reveal" data-zh="Utoappia 專注打造沉穩、細緻的行動應用——從陪你下棋的 AI 教練、隨身的數位香火，到子午流注與五運六氣等中醫經典理論工具。">Utoappia builds calm, carefully crafted apps — from classic board games taught by a patient AI coach, to a pocket temple, to precise tools for the classical theory of Traditional Chinese Medicine.</p>
+          <div class="hero-cta reveal">
+            <a class="btn btn-primary" href="#apps" data-zh="瀏覽作品">Explore our apps</a>
+            <div class="store-row">
+              <a class="store-btn" href="https://apps.apple.com/developer/id1111361894" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 1.43c0 1.14-.5 2.27-1.18 3.08-.74.9-1.99 1.57-2.99 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.2-2.98.81-.94 2.15-1.64 3.25-1.68.03.13.06.28.06.43zm4.56 15.71c-.03.07-.46 1.58-1.52 3.12-.94 1.34-1.94 2.71-3.43 2.71-1.52 0-1.9-.88-3.63-.88-1.7 0-2.3.91-3.67.91-1.38 0-2.33-1.26-3.43-2.8C3.96 18.38 2.93 15.57 2.93 12.92c0-4.28 2.8-6.55 5.55-6.55 1.45 0 2.67.95 3.6.95.86 0 2.22-1.01 3.9-1.01.61 0 2.89.06 4.37 2.19-.13.09-2.38 1.37-2.38 4.19 0 3.26 2.85 4.42 2.96 4.45z"/></svg>
+                <span><small data-zh="前往">Find us on the</small>App Store</span>
+              </a>
+              <a class="store-btn" href="https://play.google.com/store/apps/developer?id=Utoappia&amp;hl=en-US" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00c3ff" d="M3.6 1.8 13.5 12 3.6 22.2c-.36-.2-.6-.6-.6-1.1V2.9c0-.5.24-.9.6-1.1z"/><path fill="#ffc400" d="M17 8.5 13.5 12l3.5 3.5 3.9-2.2c.9-.5.9-1.9 0-2.4z"/><path fill="#00d36b" d="M3.6 1.8c.36-.2.82-.2 1.2 0L17 8.5 13.5 12z"/><path fill="#ff3a44" d="M13.5 12 17 15.5 4.8 22.2c-.38.2-.84.2-1.2 0z"/></svg>
+                <span><small data-zh="前往">Get it on</small>Google Play</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" aria-hidden="true">
+          <div class="tile t1"><img src="assets/img/games/go.png" alt=""></div>
+          <div class="tile t2"><img src="assets/img/apps/xinchengzeling.png" alt=""></div>
+          <div class="tile t3"><img src="assets/img/apps/chrono-acupuncture.png" alt=""></div>
+          <div class="tile t4"><img src="assets/img/apps/wuyunliuqi.png" alt=""></div>
+          <div class="tile t5"><img src="assets/img/games/chinese-chess.png" alt=""></div>
+          <img class="owl" src="assets/img/apps/board-game-coach-owl.png" alt="">
+          <div class="seal-stamp">烏托<br>邦</div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <dl class="stats reveal">
+          <div><dt data-zh="應用系列">App series</dt><dd>4</dd></div>
+          <div><dt data-zh="已上架應用">Apps on the stores</dt><dd>10</dd></div>
+          <div><dt data-zh="支援平台">Platforms</dt><dd>iOS · Android</dd></div>
+          <div><dt data-zh="開發至今">Building since</dt><dd>2016</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ───────────── Apps ───────────── -->
+    <section class="apps" id="apps">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-zh="作品">Our apps</p>
+          <h2 class="h2" data-zh="四個系列，一份用心。">Four series, one standard of care.</h2>
+          <p class="section-lede" data-zh="每一款應用都從經典出發：千年流傳的棋局、廟埕的香火，以及中醫典籍中的時間醫學。">Each one starts from something that has lasted for centuries — the games people have played for millennia, the rituals of a neighbourhood temple, the time-based medicine of the classical texts.</p>
+        </header>
+
+        <!-- Board Game Coach -->
+        <article class="app" id="board-game-coach" style="--accent: var(--teal)">
+          <div class="app-copy reveal">
+            <div class="app-title">
+              <img class="app-icon app-icon-owl" src="assets/img/apps/board-game-coach-owl.png" alt="" width="64" height="64">
+              <div>
+                <p class="app-kicker" data-zh="棋類遊戲 · 系列作品">Board games · App series</p>
+                <h3 class="h3">Board Game Coach</h3>
+              </div>
+            </div>
+            <p class="app-tagline" data-zh="經典棋類遊戲，配一位耐心的教練。">Classic board games, with a patient coach.</p>
+            <p data-zh="學習規則、與程度相當的 AI 對手對局，並看懂每一步背後的道理。每一種棋都是一款獨立 App，支援英、簡、繁、日、韓五種語言。">Learn the rules, play an AI opponent at your level, and understand the reasoning behind every move. Each game is its own app, available in English, Chinese, Japanese and Korean.</p>
+            <ul class="checks">
+              <li data-zh="從入門到實戰的循序教學">Step-by-step lessons from first move to real games</li>
+              <li data-zh="可調難度的 AI 對手與逐步講解">Adjustable AI opponent that explains its thinking</li>
+              <li data-zh="沒有廣告，沒有追蹤">No ads, no tracking</li>
+            </ul>
+            <div class="app-links">
+              <a class="btn btn-primary" href="https://utoappia.github.io/Board-Game-Coach_ProductPage/" data-zh="查看全部棋類 →">See all games →</a>
+            </div>
+          </div>
+
+          <div class="app-visual visual-games reveal">
+            <ul class="game-grid">
+              <li><a href="https://utoappia.github.io/Board-Game-Coach_ProductPage/go/"><img src="assets/img/games/go.png" alt="" loading="lazy"><span data-zh="圍棋">Go</span><i class="avail both" title="iOS + Android"></i></a></li>
+              <li><a href="https://utoappia.github.io/Board-Game-Coach_ProductPage/four-in-a-row/"><img src="assets/img/games/four-in-a-row.png" alt="" loading="lazy"><span data-zh="四子棋">Four in a Row</span><i class="avail both" title="iOS + Android"></i></a></li>
+              <li><a href="https://utoappia.github.io/Board-Game-Coach_ProductPage/reversi/"><img src="assets/img/games/reversi.png" alt="" loading="lazy"><span data-zh="黑白棋">Reversi</span><i class="avail both" title="iOS + Android"></i></a></li>
+              <li><a href="https://utoappia.github.io/Board-Game-Coach_ProductPage/chess/"><img src="assets/img/games/chess.png" alt="" loading="lazy"><span data-zh="西洋棋">Chess</span><i class="avail android" title="Android"></i></a></li>
+              <li><a href="https://utoappia.github.io/Board-Game-Coach_ProductPage/chinese-chess/"><img src="assets/img/games/chinese-chess.png" alt="" loading="lazy"><span data-zh="象棋">Xiangqi</span><i class="avail android" title="Android"></i></a></li>
+              <li><a href="https://utoappia.github.io/Board-Game-Coach_ProductPage/shogi/"><img src="assets/img/games/shogi.png" alt="" loading="lazy"><span data-zh="將棋">Shogi</span><i class="avail android" title="Android"></i></a></li>
+              <li><a href="https://utoappia.github.io/Board-Game-Coach_ProductPage/checkers/"><img src="assets/img/games/checkers.png" alt="" loading="lazy"><span data-zh="美式跳棋">Checkers</span><i class="avail android" title="Android"></i></a></li>
+              <li><a href="https://utoappia.github.io/Board-Game-Coach_ProductPage/gomoku/"><img src="assets/img/games/gomoku.png" alt="" loading="lazy"><span data-zh="五子棋">Gomoku</span><i class="avail soon" title="Coming soon"></i></a></li>
+              <li><a href="https://utoappia.github.io/Board-Game-Coach_ProductPage/mancala/"><img src="assets/img/games/mancala.png" alt="" loading="lazy"><span data-zh="播棋">Mancala</span><i class="avail soon" title="Coming soon"></i></a></li>
+              <li><a href="https://utoappia.github.io/Board-Game-Coach_ProductPage/nine-mens-morris/"><img src="assets/img/games/nine-mens-morris.png" alt="" loading="lazy"><span data-zh="九子棋">Nine Men's Morris</span><i class="avail soon" title="Coming soon"></i></a></li>
+              <li><a href="https://utoappia.github.io/Board-Game-Coach_ProductPage/dots-and-boxes/"><img src="assets/img/games/dots-and-boxes.png" alt="" loading="lazy"><span data-zh="點格棋">Dots and Boxes</span><i class="avail soon" title="Coming soon"></i></a></li>
+              <li class="more"><a href="https://utoappia.github.io/Board-Game-Coach_ProductPage/"><b>+3</b><span data-zh="規劃中">planned</span></a></li>
+            </ul>
+            <p class="legend">
+              <span><i class="avail both"></i>iOS + Android</span>
+              <span><i class="avail android"></i>Android</span>
+              <span><i class="avail soon"></i><span data-zh="即將推出">Coming soon</span></span>
+            </p>
+          </div>
+        </article>
+
+        <!-- 心誠則靈 -->
+        <article class="app app-flip" id="xinchengzeling" style="--accent: var(--crimson)">
+          <div class="app-copy reveal">
+            <div class="app-title">
+              <img class="app-icon" src="assets/img/apps/xinchengzeling.png" alt="心誠則靈 app icon" width="64" height="64">
+              <div>
+                <p class="app-kicker" data-zh="生活 · 祈福">Lifestyle · Faith &amp; mindfulness</p>
+                <h3 class="h3 cjk">心誠則靈</h3>
+              </div>
+            </div>
+            <p class="app-tagline" data-zh="把心中的那份虔誠，帶在身邊。">A pocket temple — carry your devotion with you.</p>
+            <p data-zh="不用特地跑一趟廟裡，也能上香、擺供、擲筊問事。一座隨身的數位香火，讓忙碌的日子裡，隨時靜下心來祈一份福、求一份安。">No trip to the temple required: offer incense and fruit, cast moon blocks to seek guidance, and light a lantern for the people you care about — a quiet daily ritual in the middle of a busy life.</p>
+            <ul class="checks">
+              <li data-zh="上香拜拜、擲筊問事、點光明燈">Offer incense, cast moon blocks, light blessing lanterns</li>
+              <li data-zh="敲木魚積功德，禪園澆樹許願">Tap the wooden fish for merit; tend a Bodhi tree in the Zen garden</li>
+              <li data-zh="圍棋、象棋等靜心小遊戲">Calming mini-games, including Go and Xiangqi</li>
+            </ul>
+            <div class="app-links">
+              <a class="btn btn-primary" href="https://utoappia.github.io/Game_ChineseAltar_ProductPage/" data-zh="產品介紹 →">Product page →</a>
+              <a class="btn btn-ghost" href="https://apps.apple.com/app/%E5%BF%83%E8%AA%A0%E5%89%87%E9%9D%88/id1399972449" target="_blank" rel="noopener">App Store</a>
+              <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.utoappia.worshipapp" target="_blank" rel="noopener">Google Play</a>
+            </div>
+          </div>
+
+          <div class="app-visual visual-temple reveal" aria-hidden="true">
+            <div class="glow"></div>
+            <img class="big-icon" src="assets/img/apps/xinchengzeling.png" alt="">
+            <span class="chip c1">🙏 <b data-zh="上香">Incense</b></span>
+            <span class="chip c2">🥠 <b data-zh="擲筊">Moon blocks</b></span>
+            <span class="chip c3">🪔 <b data-zh="光明燈">Lanterns</b></span>
+            <span class="chip c4">🪵 <b data-zh="木魚">Wooden fish</b></span>
+            <span class="chip c5">🌳 <b data-zh="禪園">Zen garden</b></span>
+          </div>
+        </article>
+
+        <!-- Chrono-Acupuncture -->
+        <article class="app" id="chrono-acupuncture" style="--accent: var(--gold)">
+          <div class="app-copy reveal">
+            <div class="app-title">
+              <img class="app-icon round" src="assets/img/apps/chrono-acupuncture.png" alt="Chrono-Acupuncture app icon" width="64" height="64">
+              <div>
+                <p class="app-kicker" data-zh="醫療 · 中醫">Medical · Traditional Chinese Medicine</p>
+                <h3 class="h3">Chrono-Acupuncture <span class="cjk alt-name">子午靈龜</span></h3>
+              </div>
+            </div>
+            <p class="app-tagline" data-zh="子午流注 · 靈龜飛騰，即時與擇時開穴。">Real-time and time-selected acupoint opening.</p>
+            <p data-zh="依日時干支自動推算當令開穴，涵蓋靈龜八法、飛騰八法、子午流注納子法與納甲法、養子時刻注穴法等六種經典方法，專為臨床與學習而設計。">Chrono-acupuncture describes the rhythmic, time-dependent flow of Qi through the meridians. The app computes which points open right now — or at any chosen time — using six classical methods, built for practitioners and students alike.</p>
+            <ul class="checks">
+              <li data-zh="靈龜八法、飛騰八法、納甲法、納子法等">Ling Gui Ba Fa, Fei Teng Ba Fa, Na Jia Fa, Na Zi Fa and more</li>
+              <li data-zh="十二時辰流注時鐘與穴位參考">Twelve-hour organ clock and acupoint reference by meridian</li>
+              <li data-zh="無廣告，不收集任何使用者資訊">No ads, and no user data collected</li>
+            </ul>
+            <div class="app-links">
+              <a class="btn btn-primary" href="https://utoappia.github.io/ZiWuLingGui_ProductPage/" data-zh="產品介紹 →">Product page →</a>
+              <a class="btn btn-ghost" href="https://apps.apple.com/ca/app/chrono-acupuncture-lite/id1116574085" target="_blank" rel="noopener">App Store</a>
+              <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.dnrstudio.zhiwulinggui" target="_blank" rel="noopener">Google Play</a>
+            </div>
+          </div>
+
+          <div class="app-visual visual-phones reveal">
+            <figure class="phone p1"><img src="assets/img/screens/chrono-method.jpg" alt="Chrono-Acupuncture: point-opening method screen" loading="lazy" width="427" height="760"></figure>
+            <figure class="phone p2"><img src="assets/img/screens/chrono-bytime.jpg" alt="Chrono-Acupuncture: open acupoints by time" loading="lazy" width="427" height="760"></figure>
+            <figure class="phone p3"><img src="assets/img/screens/chrono-meridian.jpg" alt="Chrono-Acupuncture: meridian clock" loading="lazy" width="427" height="760"></figure>
+          </div>
+        </article>
+
+        <!-- 五運六氣 -->
+        <article class="app app-flip" id="wuyunliuqi" style="--accent: var(--jade)">
+          <div class="app-copy reveal">
+            <div class="app-title">
+              <img class="app-icon round" src="assets/img/apps/wuyunliuqi.png" alt="五運六氣 app icon" width="64" height="64">
+              <div>
+                <p class="app-kicker" data-zh="健康 · 中醫運氣學">Health · TCM calendar theory</p>
+                <h3 class="h3 cjk">五運六氣 <span class="alt-name latin">Wu Yun Liu Qi</span></h3>
+              </div>
+            </div>
+            <p class="app-tagline" data-zh="以天干地支推算五運六氣，洞察天時與人體。">Read the climate of the year through the Five Movements and Six Qi.</p>
+            <p data-zh="運氣學說是中國古代研究天時氣候變化及其對人體影響的學說。輸入任意日期，即可推算當年主運、客運、主氣、客氣與客主加臨，並以多種圖表呈現。">An ancient Chinese system that relates the cycles of climate to health. Enter any date and the app derives the host and guest movements, host and guest Qi, and their interaction — presented as clear tables and charts.</p>
+            <ul class="checks">
+              <li data-zh="總表、五運圖、六氣圖與總圖">Summary table, Five Movements, Six Qi and combined charts</li>
+              <li data-zh="可選擇大寒或立春為交氣日，並可對照西洋占星">Choose Da Han or Li Chun as the Qi transition; optional Western astrology comparison</li>
+              <li data-zh="所有推算於裝置本機完成，不收集資料">All calculations run on-device; no data collected</li>
+            </ul>
+            <div class="app-links">
+              <a class="btn btn-primary" href="https://utoappia.github.io/WuYunLiuQi_ProductPage/" data-zh="產品介紹 →">Product page →</a>
+              <a class="btn btn-ghost" href="https://apps.apple.com/app/%E4%BA%94%E9%81%8B%E5%85%AD%E6%B0%A3/id1274285190" target="_blank" rel="noopener">App Store</a>
+              <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.wuyunliuqi_mobile" target="_blank" rel="noopener">Google Play</a>
+            </div>
+          </div>
+
+          <div class="app-visual visual-cycle reveal" aria-hidden="true">
+            <svg class="ring" viewBox="0 0 400 400">
+              <defs>
+                <path id="r-outer" d="M200,200 m-170,0 a170,170 0 1,1 340,0 a170,170 0 1,1 -340,0"/>
+                <path id="r-inner" d="M200,200 m-135,0 a135,135 0 1,1 270,0 a135,135 0 1,1 -270,0"/>
+              </defs>
+              <circle cx="200" cy="200" r="190" class="ring-line"/>
+              <circle cx="200" cy="200" r="152" class="ring-line"/>
+              <circle cx="200" cy="200" r="117" class="ring-line"/>
+              <g class="spin slow"><text class="ring-text"><textPath href="#r-outer" textLength="1060">子 · 丑 · 寅 · 卯 · 辰 · 巳 · 午 · 未 · 申 · 酉 · 戌 · 亥 ·</textPath></text></g>
+              <g class="spin rev"><text class="ring-text inner"><textPath href="#r-inner" textLength="840">甲 · 乙 · 丙 · 丁 · 戊 · 己 · 庚 · 辛 · 壬 · 癸 ·</textPath></text></g>
+            </svg>
+            <img class="ring-icon" src="assets/img/apps/wuyunliuqi.png" alt="">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ───────────── Approach ───────────── -->
+    <section class="approach" id="approach">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-zh="理念">Our approach</p>
+          <h2 class="h2" data-zh="慢工，才出細活。">Small studio. Careful work.</h2>
+        </header>
+        <div class="pillars">
+          <div class="pillar reveal">
+            <span class="pillar-glyph cjk">本</span>
+            <h3 data-zh="以經典為本">Rooted in the source</h3>
+            <p data-zh="我們先研讀原典、棋理與數百年的實踐，再動手寫第一行程式碼。">We study the classical texts, game theory and centuries of practice before writing the first line of code — accuracy comes first.</p>
+          </div>
+          <div class="pillar reveal">
+            <span class="pillar-glyph cjk">靜</span>
+            <h3 data-zh="沉穩的設計">Calm by design</h3>
+            <p data-zh="清楚的說明勝過喧鬧的介面。我們的應用耐心引導，而不是催促你。">Clear explanations over noise. Our apps guide patiently instead of pushing — they should leave you calmer than they found you.</p>
+          </div>
+          <div class="pillar reveal">
+            <span class="pillar-glyph cjk">信</span>
+            <h3 data-zh="尊重隱私">Respectful of privacy</h3>
+            <p data-zh="Board Game Coach、子午靈龜與五運六氣皆無廣告，也不收集任何個人資料。">Board Game Coach, Chrono-Acupuncture and 五運六氣 show no ads and collect no personal data. Your study and play stay yours.</p>
+          </div>
+          <div class="pillar reveal">
+            <span class="pillar-glyph cjk">通</span>
+            <h3 data-zh="跨越語言">Made for many languages</h3>
+            <p data-zh="提供中文與英文，Board Game Coach 更支援英、簡、繁、日、韓五種語言。">Available in Chinese and English, with Board Game Coach in five languages — so traditions can travel further.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Contact ───────────── -->
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="contact-card reveal">
+          <div>
+            <p class="eyebrow light" data-zh="聯絡我們">Get in touch</p>
+            <h2 class="h2" data-zh="有問題、建議或合作想法？">Questions, feedback, or an idea to share?</h2>
+            <p data-zh="我們會親自閱讀每一封來信。">Every message is read by the people who build the apps.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-light" href="mailto:utoappia@gmail.com">utoappia@gmail.com</a>
+            <div class="contact-stores">
+              <a href="https://apps.apple.com/developer/id1111361894" target="_blank" rel="noopener" data-zh="App Store 開發者頁面 ↗">All apps on the App Store ↗</a>
+              <a href="https://play.google.com/store/apps/developer?id=Utoappia&amp;hl=en-US" target="_blank" rel="noopener" data-zh="Google Play 開發者頁面 ↗">All apps on Google Play ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ───────────── Footer ───────────── -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="var(--seal)"/><path d="M12 10v11.5a8 8 0 0 0 16 0V10" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><circle cx="20" cy="21.5" r="2.4" fill="#fff"/></svg>
+          <span class="brand-name">Utoappia</span>
+        </a>
+        <p data-zh="以科技傳承經典智慧。">Timeless traditions, thoughtfully made modern.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h4 data-zh="作品">Apps</h4>
+          <a href="https://utoappia.github.io/Board-Game-Coach_ProductPage/">Board Game Coach</a>
+          <a href="https://utoappia.github.io/Game_ChineseAltar_ProductPage/" class="cjk">心誠則靈</a>
+          <a href="https://utoappia.github.io/ZiWuLingGui_ProductPage/">Chrono-Acupuncture</a>
+          <a href="https://utoappia.github.io/WuYunLiuQi_ProductPage/" class="cjk">五運六氣</a>
+        </div>
+        <div>
+          <h4 data-zh="商店">Stores</h4>
+          <a href="https://apps.apple.com/developer/id1111361894" target="_blank" rel="noopener">App Store</a>
+          <a href="https://play.google.com/store/apps/developer?id=Utoappia&amp;hl=en-US" target="_blank" rel="noopener">Google Play</a>
+        </div>
+        <div>
+          <h4 data-zh="支援">Support</h4>
+          <a href="mailto:utoappia@gmail.com" data-zh="電子郵件">Email us</a>
+          <a href="app-ads.txt">app-ads.txt</a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <p>© <span id="year">2026</span> Utoappia. <span data-zh="版權所有。">All rights reserved.</span></p>
+      <a href="#top" data-zh="回到頂部 ↑">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
